@@ -1,6 +1,6 @@
 ## Ventilator
 
-#### Topics ( HyundaiHT ):
+#### Topics ( HyundaiHT )
 
 - ventilator/
     - power: bool
@@ -12,7 +12,7 @@
     - timer/status: bool
         - Read Only
 
-#### Optional:
+##### Optional
 
 - ventilator/
     - ``timer/status == true`` timer: (uint) Duration (in minutes)
@@ -23,13 +23,13 @@
 <br>
 <hr>
 
-#### ``string`` VentilatorMode:
+#### ``string`` VentilatorMode
 
 - Off
 - Normal
 - Passthrough
 
-#### ``uint | string`` VentilatorFanSpeed:
+#### ``uint | string`` VentilatorFanSpeed
 
 - Low = 1
 - Medium = 2
